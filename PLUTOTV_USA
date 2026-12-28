@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/ripperenator/mi-epg/guide/guide.xml.gz"
+#EXTM3U url-tvg="https://raw.githubusercontent.com/ripperenator/mi-epg/guide/guide.xml.gz,https://i.mjh.nz/PlutoTV/us.xml"
 #EXTINF:-1 tvg-id="ORBITTV.do" tvg-name="ORBIT TV" tvg-logo="https://i.imgur.com/g81rbY9.png" group-title="Peliculas",ORBIT TV
 https://edge.essastream.com/orbittv/index.m3u8
 #EXTINF:-1 tvg-id="ImagenUniversalTV.do" tvg-name="ImagenUniversalTv" tvg-logo="https://i.imgur.com/SYtiP3s.png" group-title="Peliculas",ImagenUniversalTv
